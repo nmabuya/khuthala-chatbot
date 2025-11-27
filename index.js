@@ -8,7 +8,7 @@ app.get("/", (req, res) => {
 
 // Webhook verification
 app.get("/webhook", (req, res) => {
-  const verify_token = "abc123"; // change to your own token
+  const verify_token = "AAYGSllu3XcBQBOCD0bUcuAK5nldKSZCaLLdpQm6srqRCAkEVw25nxzB2JpohupDNd8HdqLvEUlFiCbhhCDZCjBRM3YcpbU1vZAhOihq4Urdv8EL0nu6bciWdijwMCNbyq3hHV2IIGfCtXtCWx6syWRco3C3HjeTG90G3qZBR7G5qkdZBj12w0w8L7B1fLB9DD6vQ0dLyaYRtbKq6PzVMTscI2n2x4AKEVf6TJV62adyFv5ZChi2clB45VODCcGcSLddeOZBYuvxIGl2FNLM1xZBXwZDZD"; // change to your own token
 
   const mode = req.query["hub.mode"];
   const token = req.query["hub.verify_token"];
